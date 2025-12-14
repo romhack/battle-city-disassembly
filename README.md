@@ -102,7 +102,7 @@ The ROM is required because graphics (CHR) data is extracted during the build pr
 ```batch
 build.bat
 ```
-# Graphics data is automatically extracted from the original ROM during assembly
+Graphics data is automatically extracted from the original ROM during assembly
 
 ## Modifying the Game
 
